@@ -1,0 +1,149 @@
+.site-header {
+    width: 100%;
+    background: #FDFBD4;
+    color: #06402B;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.announcement-bar {
+    min-height: 32px;
+    padding: 5px 5%;
+    background: #06402B;
+    color: #FFD700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.announcement-left,
+.announcement-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-main {
+    min-height: 78px;
+    width: 100%;
+    padding: 6px 4%;
+    display: grid;
+    grid-template-columns: 250px 1fr 100px;
+    align-items: center;
+    gap: 15px;
+    background: #FDFBD4;
+
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo {
+    display: block;
+    width: 230px;
+    height: 65px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.header-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 22px;
+}
+
+.header-icon {
+    position: relative;
+    padding: 5px;
+    border: none;
+    background: transparent;
+    color: #06402B;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-icon svg {
+    width: 25px;
+    height: 25px;
+    stroke-width: 2.5;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    min-width: 17px;
+    height: 17px;
+    padding: 2px 4px;
+    border-radius: 50%;
+    background: #FFD700;
+    color: #06402B;
+    font-size: 10px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .header-main {
+        grid-template-columns: 190px 1fr 80px;
+        gap: 8px;
+        padding: 6px 3%;
+    }
+
+    .brand-logo {
+        width: 185px;
+        height: 58px;
+    }
+}
+
+@media (max-width: 600px) {
+    .announcement-bar {
+        padding: 7px 8px;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px 12px;
+        font-size: 10px;
+    }
+
+    .header-main {
+        position: relative;
+        min-height: 64px;
+        grid-template-columns: 1fr auto auto;
+        gap: 10px;
+        padding: 6px 4%;
+    }
+
+    .brand-logo {
+        width: 160px;
+        height: 50px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .header-icon svg {
+        width: 21px;
+        height: 21px;
+    }
+}
+
+@media (max-width: 350px) {
+    .brand-logo {
+        width: 135px;
+    }
+
+    .header-main {
+        gap: 5px;
+    }
+}

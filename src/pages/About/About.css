@@ -1,0 +1,401 @@
+.about-section {
+    width: 100%;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #FDFBD4;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    line-height: normal;
+}
+
+.about-banner-frame {
+    width: 100%;
+    line-height: 0;
+}
+
+.about-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: none !important;
+    outline: none;
+    box-shadow: none;
+}
+
+/* ABOUT MUTHU MESS */
+
+.about-copy-card {
+    display: contents;
+}
+
+.about-center-content {
+    position: absolute;
+    top: 12%;
+    left: 49%;
+    transform: translateX(-50%);
+    width: 35%;
+    text-align: center;
+    color: #06402B;
+}
+
+.about-center-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(19px, 2vw, 32px);
+    font-weight: bold;
+    margin: 0 0 clamp(20px, 2.5vw, 38px);
+    white-space: nowrap;
+}
+
+.about-center-content p {
+    font-family: Georgia, serif;
+    font-size: clamp(11px, 1.05vw, 17px);
+    line-height: 1.7;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 50px;
+    max-width: 95%;
+}
+
+.about-divider {
+    display: none;
+}
+
+/* KNOW MORE BUTTON */
+
+.about-center-button {
+    position: absolute;
+    top: 59%;
+    left: 50%;
+    margin-top: 20px;
+    transform: translate(-50%, -50%);
+    width: 15%;
+    text-align: center;
+    color: #FDFBD4;
+    font-size: clamp(15px, 1vw, 16px);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.about-center-button span {
+    margin-left: 7px;
+}
+
+/* OUR PROMISE */
+
+.about-promise {
+    position: absolute;
+    top: 8%;
+    left: 80%;
+    width: 16%;
+    height: 62%;
+    color: #FDFBD4;
+}
+
+.about-promise h2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    color: #FFD700;
+    margin-top: 10px;
+    font-family: Georgia, serif;
+    font-size: clamp(15px, 1.45vw, 22px);
+    font-weight: bold;
+   
+}
+
+.about-promise p {
+    position: absolute;
+    left: 8%;
+    width: 90%;
+    margin: 0;
+    line-height: 1.5;
+    font-size: clamp(10px, 0.95vw, 15px);
+    color: #FDFBD4;
+    text-align: left;
+}
+
+.about-promise p:nth-of-type(1) {
+    top: 30%;
+}
+
+.about-promise p:nth-of-type(2) {
+    top: 51%;
+}
+
+.about-promise p:nth-of-type(3) {
+    top: 74%;
+}
+
+.about-promise-mobile {
+    display: none;
+}
+
+/* BOTTOM FEATURES */
+
+.about-bottom-features {
+    position: absolute;
+    bottom: 5%;
+    left: 5%;
+    width: 92%;
+    height: 17%;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+
+    text-align: center;
+    color: #06402B;
+}
+
+.about-bottom-features div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left: 34%;
+    gap: 5px;
+}
+
+.about-bottom-features strong {
+    font-family: Georgia, serif;
+    font-size: clamp(11px, 1vw, 16px);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.about-bottom-features span {
+    font-size: clamp(9px, 0.85vw, 14px);
+    white-space: nowrap;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .about-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding-bottom: 26px;
+        border-top: 2px solid #D4AF37 !important;
+    }
+
+    .about-banner-frame {
+        width: 100%;
+        aspect-ratio: 700 / 510;
+        overflow: hidden;
+    }
+
+    .about-banner {
+        width: 310%;
+        max-width: none;
+        height: auto;
+        transform: none;
+    }
+
+    .about-copy-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        width: calc(100% - 32px);
+        padding: 18px 16px;
+        background: #FDFBD4;
+        border: 2px solid #D4AF37;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .about-center-content {
+        position: static;
+        transform: none;
+        width: 100%;
+        padding: 0;
+        text-align: center;
+    }
+
+    .about-center-content h2 {
+        font-size: 22px;
+        margin: 0;
+        white-space: normal;
+    }
+
+    .about-divider {
+        display: block;
+        width: min(220px, 82%);
+        height: 26px;
+        margin: 8px auto 10px;
+        background-image: url("../../assets/home/About.png");
+        background-repeat: no-repeat;
+        background-size: 600% auto;
+        background-position: 50% 24%;
+    }
+
+    .about-center-content p {
+        font-size: 14px;
+        line-height: 1.65;
+        margin: 0 auto;
+        max-width: 100%;
+    }
+
+    .about-center-button {
+        position: static;
+        transform: none;
+        width: auto;
+        margin: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 11px 26px;
+        background: #06402B;
+        color: #FDFBD4;
+        border: 2px solid #D4AF37;
+        border-radius: 999px;
+        font-size: 15px;
+    }
+
+    .about-center-button span {
+        margin-left: 0;
+    }
+
+    .about-promise {
+        position: relative;
+        top: auto;
+        left: auto;
+        box-sizing: border-box;
+        width: min(calc(100% - 32px), 420px);
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+        padding: 18px 22px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: #FDFBD4;
+        border: 3px double #D4AF37;
+        border-radius: 22px;
+        background-color: #06402B;
+        background-image: none;
+        box-shadow: none;
+    }
+
+    .about-promise h2 {
+        position: static;
+        width: 100%;
+        margin: 0 0 14px;
+        color: #FFD700;
+        font-family: Georgia, serif;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .about-promise > p {
+        display: none;
+    }
+
+    .about-promise-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .about-promise-row {
+        display: grid;
+        grid-template-columns: 42px minmax(0, 1fr);
+        align-items: center;
+        column-gap: 12px;
+        min-height: 44px;
+    }
+
+    .about-promise-row img {
+        display: block;
+        width: 42px;
+        height: 42px;
+        object-fit: contain;
+    }
+
+    .about-promise .about-promise-mobile p {
+        position: static;
+        left: auto;
+        top: auto;
+        width: auto;
+        margin: 0;
+        color: #FDFBD4;
+        font-size: 14px;
+        line-height: 1.3;
+        text-align: left;
+    }
+
+    .about-bottom-features {
+        position: static;
+        width: calc(100% - 32px);
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 164px;
+        gap: 12px;
+    }
+
+    .about-bottom-features div {
+        position: relative;
+        min-height: 164px;
+        padding: 78px 10px 12px;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: center;
+        gap: 5px;
+        background: #FDFBD4;
+        border: 1.5px solid #D4AF37;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .about-bottom-features div::before {
+        position: absolute;
+        top: 8px;
+        left: 50%;
+        width: 62px;
+        height: 62px;
+        transform: translateX(-50%);
+        background-image: url("../../assets/home/About.png");
+        background-repeat: no-repeat;
+        background-size: 2100% auto;
+        content: "";
+    }
+
+    .about-bottom-features div:nth-child(1)::before {
+        background-position: 7.7% 92.5%;
+    }
+
+    .about-bottom-features div:nth-child(2)::before {
+        background-position: 31.1% 92.5%;
+    }
+
+    .about-bottom-features div:nth-child(3)::before {
+        background-position: 56.6% 92.5%;
+    }
+
+    .about-bottom-features div:nth-child(4)::before {
+        background-position: 80.7% 92.5%;
+    }
+
+    .about-bottom-features strong {
+        color: #06402B;
+        font-family: Georgia, serif;
+        font-size: 13px;
+        white-space: normal;
+    }
+
+    .about-bottom-features span {
+        color: #06402B;
+        font-size: 12px;
+        white-space: normal;
+    }
+}

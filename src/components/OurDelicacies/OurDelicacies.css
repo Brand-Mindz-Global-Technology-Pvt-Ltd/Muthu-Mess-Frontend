@@ -1,0 +1,472 @@
+/* FIX TOP SNACKS IMAGE */
+
+.snacks-card img {
+    width: 82%;
+    height: 62%;
+    object-fit: cover;
+    object-position: center;
+    clip-path: inset(5% 4% 10% 4%);
+}
+
+/* FIX BOTTOM PRODUCT CARDS */
+
+.specials-grid {
+    top: 56.5%;
+    height: 36.5%;
+}
+
+.special-card {
+    box-sizing: border-box;
+    padding: 12px 8px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+    gap: 3px;
+}
+
+/* IMAGE INSIDE GOLD FRAME */
+
+.special-image-wrap {
+    width: 88%;
+    height: 43%;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 7px;
+    flex-shrink: 0;
+}
+
+.special-image-wrap img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* PRODUCT NAME */
+
+.special-card h3 {
+    margin: 4px 0 0;
+    color: #06402B;
+    font-size: clamp(11px, 1.1vw, 17px);
+    font-weight: bold;
+    text-align: center;
+}
+
+/* PRICE */
+
+.special-price {
+    margin: 0;
+    color: #06402B;
+    font-size: clamp(10px, 1vw, 15px);
+    font-weight: bold;
+}
+
+/* BUTTON */
+
+.add-cart-btn {
+    margin-top: 3px;
+    padding: 7px 13px;
+    border: none;
+    border-radius: 20px;
+    background: #06402B;
+    color: #FDFBD4;
+    font-size: clamp(9px, 0.9vw, 13px);
+    font-weight: bold;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .special-card {
+        padding: 8px 3px;
+        gap: 2px;
+    }
+
+    .special-image-wrap {
+        width: 95%;
+        height: 38%;
+    }
+
+    .special-card h3 {
+        font-size: 8px;
+    }
+
+    .special-price {
+        font-size: 8px;
+    }
+
+    .add-cart-btn {
+        font-size: 7px;
+        padding: 4px 5px;
+    }
+}
+
+.our-delicacies {
+    width: 100%;
+    background: #FDFBD4;
+    overflow: hidden;
+}
+
+.delicacies-banner-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.delicacies-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Main headings */
+.delicacies-main-title,
+.specials-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 27%;
+    text-align: center;
+    color: #FFD700;
+    font-family: Georgia, serif;
+    font-size: clamp(14px, 2vw, 30px);
+    font-weight: bold;
+    margin: 0;
+}
+
+.delicacies-main-title {
+    top: 4.2%;
+}
+
+.specials-title {
+    top: 48%;
+}
+
+/* Top 6 categories */
+.delicacies-grid {
+    position: absolute;
+    top: 10.8%;
+    left: 4.6%;
+    width: 90.8%;
+    height: 30.5%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.5%;
+}
+
+.delicacy-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 8% 5% 3%;
+}
+
+.delicacy-card img {
+    width: 100%;
+    height: 78%;
+    object-fit: contain;
+}
+
+.delicacy-card h3 {
+    color: #06402B;
+    font-size: clamp(10px, 1.1vw, 18px);
+    font-weight: bold;
+    text-align: center;
+    margin: 4px 0 0;
+}
+
+/* Bottom 5 special dishes */
+.specials-grid {
+    position: absolute;
+    top: 55.5%;
+    left: 4%;
+    width: 92%;
+    height: 38%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.8%;
+}
+
+.special-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2% 4%;
+}
+
+.special-card img {
+    width: 100%;
+    height: 48%;
+    object-fit: contain;
+}
+
+.special-card h3 {
+    color: #06402B;
+    font-size: clamp(11px, 1.2vw, 19px);
+    font-weight: bold;
+    text-align: center;
+    margin: 12px 0 0;
+}
+
+@media (max-width: 600px) {
+
+    .delicacy-card h3,
+    .special-card h3 {
+        font-size: 8px;
+    }
+
+    .delicacy-card {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .special-card {
+        padding-left: 1%;
+        padding-right: 1%;
+    }
+}
+
+/* FEATURED PRODUCTS - FINAL ALIGNMENT */
+
+.specials-grid {
+    top: 56.5%;
+    height: 36.5%;
+}
+
+.special-card {
+    box-sizing: border-box;
+    padding: 22px 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px;
+    overflow: hidden;
+}
+
+/* Food image frame */
+
+.special-image-wrap {
+    width: 88%;
+    height: clamp(75px, 8vw, 105px);
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.special-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transform: scale(1.15);
+}
+
+/* Product name */
+
+.special-card h3 {
+    color: #06402B;
+    font-size: clamp(12px, 1.1vw, 17px);
+    font-weight: bold;
+    text-align: center;
+    margin: 3px 0 0;
+}
+
+/* Product price */
+
+.special-card .special-price {
+    color: #06402B;
+    font-size: clamp(11px, 1vw, 15px);
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Shopping cart button */
+
+.add-cart-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 3px;
+    padding: 7px 14px;
+    background: #06402B;
+    color: #FDFBD4;
+    border: 1px solid #06402B;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .our-delicacies {
+        padding: 24px 14px 28px;
+        border-top: 2px solid #D4AF37;
+    }
+
+    .delicacies-banner-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .delicacies-banner {
+        display: none;
+    }
+
+    .delicacies-main-title,
+    .specials-title {
+        position: static;
+        transform: none;
+        width: auto;
+        min-width: 210px;
+        max-width: 100%;
+        padding: 10px 24px;
+        background: #06402B;
+        color: #FFD700;
+        border: 2px solid #D4AF37;
+        border-radius: 999px;
+        font-size: 19px;
+        line-height: 1.2;
+    }
+
+    .specials-title {
+        margin-top: 10px;
+    }
+
+    .delicacies-grid,
+    .specials-grid {
+        position: static;
+        width: 100%;
+        height: auto;
+        display: grid;
+        gap: 10px;
+    }
+
+    .delicacies-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .specials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .delicacy-card,
+    .special-card {
+        background: #FFFDF0;
+        border: 1.5px solid #D4AF37;
+        border-radius: 14px;
+        padding: 10px 7px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 6px;
+        overflow: visible;
+        box-shadow: 0 2px 8px rgba(6, 64, 43, 0.06);
+    }
+
+   .delicacy-card {
+    min-width: 0;
+    height: 135px;
+    min-height: 135px;
+    aspect-ratio: auto;
+    padding: 8px 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: #FFFDF0;
+    border: 1.5px solid #D4AF37;
+    border-radius: 10px;
+    box-shadow: none;
+}
+    .delicacy-card:nth-child(1) {
+        background-position-x: 5.35%;
+    }
+
+    .delicacy-card:nth-child(2) {
+        background-position-x: 23.23%;
+    }
+
+    .delicacy-card:nth-child(3) {
+        background-position-x: 41.1%;
+    }
+
+    .delicacy-card:nth-child(4) {
+        background-position-x: 59%;
+    }
+
+    .delicacy-card:nth-child(5) {
+        background-position-x: 76.85%;
+    }
+
+    .delicacy-card:nth-child(6) {
+        background-position-x: 94.75%;
+    }
+
+    .delicacy-card img {
+    width: 100%;
+    height: 95px;
+    object-fit: contain;
+    clip-path: none;
+}
+
+.delicacy-card h3 {
+    font-size: 10px;
+    line-height: 1.2;
+    margin: 0;
+    text-align: center;
+}
+
+    .special-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        width: calc(50% - 6px);
+        justify-self: center;
+    }
+
+    .special-card {
+        min-height: 218px;
+        padding: 10px 8px;
+    }
+
+    .special-image-wrap {
+        width: 100%;
+        height: 96px;
+        border-radius: 10px;
+    }
+
+    .special-image-wrap img {
+        transform: scale(1.06);
+    }
+
+    .special-card h3 {
+        font-size: 13px;
+        line-height: 1.25;
+        margin: 2px 0 0;
+    }
+
+    .special-card .special-price {
+        font-size: 13px;
+    }
+
+    .add-cart-btn {
+        width: 100%;
+        min-height: 38px;
+        padding: 8px 6px;
+        font-size: 11px;
+        margin-top: auto;
+        gap: 5px;
+    }
+}
